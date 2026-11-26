@@ -10,7 +10,7 @@ authors = [
 ]
 description = "Python implementation of the Group Method of Data Handling algorithm"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.22",
     "sympy>=1.10",
